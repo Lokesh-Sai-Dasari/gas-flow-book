@@ -1,0 +1,13 @@
+version: 1
+project:
+  title: High-speed gas flow, from a 1953 report to pages you can run
+  license: MIT
+  toc:
+    - file: index.md
+    - file: nozzle.md
+    - file: shocks.md
+    - file: tables.md
+site:
+  template: book-theme
+  options:
+    hide_authors: true

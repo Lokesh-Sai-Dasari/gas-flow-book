@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.12
+plotly>=5.20
+pypdfium2>=4.30
+pillow>=10.0
+ipykernel>=6.29
+jupyter_server>=2.0
+mystmd>=1.6
+pytest>=8.0
