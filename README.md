@@ -2,8 +2,6 @@
 
 NACA Report 1135 (1953) is a classic reference for air moving near or above the speed of sound: 70 scanned pages of equations, tables and charts. This project turns its central part into an interactive online book and a small Python library, and checks the printed tables against the equations on the way.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ![A page of the book: a chart of shock wave angles with a slider for the Mach number](docs/shocks.png)
 
 ## What it found
